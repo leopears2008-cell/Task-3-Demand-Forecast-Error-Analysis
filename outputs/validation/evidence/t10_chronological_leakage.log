@@ -1,0 +1,4 @@
+TEST ID: T10 - Chronological Leakage Prevention
+Train strictly precedes test for all SKUs: True
+Earlier Last-Value forecasts invariant to future perturbation: True
+Earlier Moving-Average forecasts invariant to future perturbation: True

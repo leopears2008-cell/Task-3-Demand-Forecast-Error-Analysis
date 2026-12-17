@@ -1,0 +1,2 @@
+TEST ID: T11 - SKU Isolation
+SKU-01 forecasts identical after overwriting SKU-02 history: True

@@ -1,0 +1,6 @@
+TEST ID: T12 - Zero-Demand MAPE & Reproducibility
+Zero-demand MAPE safely returns NaN: True
+Zero-demand sMAPE finite: True
+Zero-demand sMAPE values: [200.0, 133.3333]
+Repeated runs produce byte-identical forecasts.csv: True
+Repeated runs produce byte-identical model_comparison.csv: True

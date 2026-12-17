@@ -1,0 +1,3 @@
+TEST ID: T07 - Non-Numeric Units
+Exit code: 1
+Stderr: PIPELINE ERROR [InvalidDomainValueError]: Column 'units' must contain whole numeric integers. Invalid sample(s): ['twenty'].

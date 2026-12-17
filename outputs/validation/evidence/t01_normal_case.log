@@ -1,0 +1,8 @@
+TEST ID: T01 - Normal Case
+Exit code: 0
+Stdout: Pipeline succeeded: train=127 rows, test=33 rows, evaluated_samples=33, better_model_mae=Moving-Average Baseline, better_model_rmse=Moving-Average Baseline.
+Holdout forecasts rows: 33
+Model comparison:
+                  model    MAE   RMSE    MAPE   sMAPE  evaluated_samples
+    Last-Value Baseline 4.6970 5.6702 14.1440 14.2944                 33
+Moving-Average Baseline 3.7374 4.7666 11.2612 11.3376                 33

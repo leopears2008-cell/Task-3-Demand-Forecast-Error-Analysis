@@ -1,0 +1,3 @@
+TEST ID: T05 - Missing Values
+Exit code: 1
+Stderr: PIPELINE ERROR [MissingValuesError]: Missing (NaN/null) values detected in required columns: {'units': 1}.

@@ -1,0 +1,7 @@
+sku,model,MAE,RMSE,MAPE,sMAPE,evaluated_samples
+SKU-01,Last-Value Baseline,4.8182,6.303,14.1276,14.2196,11
+SKU-01,Moving-Average Baseline,3.8182,5.3992,11.0613,11.4147,11
+SKU-02,Last-Value Baseline,4.8182,5.2829,15.0041,15.003,11
+SKU-02,Moving-Average Baseline,3.7273,4.6374,11.5301,11.4808,11
+SKU-03,Last-Value Baseline,4.4545,5.3683,13.3004,13.6606,11
+SKU-03,Moving-Average Baseline,3.6667,4.1839,11.1922,11.1173,11

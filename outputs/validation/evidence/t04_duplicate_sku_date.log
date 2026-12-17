@@ -1,0 +1,3 @@
+TEST ID: T04 - Duplicate (sku, date) Records
+Exit code: 1
+Stderr: PIPELINE ERROR [DuplicateKeyError]: Duplicate (sku, date) combination(s) detected (2 conflicting rows). Sample keys: [{'sku': 'SKU-01', 'date': '2026-01-02'}].
