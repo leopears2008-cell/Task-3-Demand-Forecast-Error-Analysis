@@ -170,8 +170,8 @@ Evaluated on **33 paired chronological holdout observations** (`11` per SKU):
 
 ### Installation (Windows PowerShell)
 ```powershell
-git clone https://github.com/leopears2008-cell/swynex-chronological-baseline.git
-cd swynex-chronological-baseline
+git clone https://github.com/leopears2008-cell/Task-3-Demand-Forecast-Error-Analysis.git
+cd Task-3-Demand-Forecast-Error-Analysis
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
