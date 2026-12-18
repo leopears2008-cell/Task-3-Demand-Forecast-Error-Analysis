@@ -1,0 +1,6 @@
+TEST ID: T07 - Empty subgroup handling
+Empty array MAE=nan, RMSE=nan, count=0
+Overall promotion=0 rows when absent:
+                  model  promotion  mae  rmse  observation_count
+    Last-Value Baseline          0  NaN   NaN                  0
+Moving-Average Baseline          0  NaN   NaN                  0

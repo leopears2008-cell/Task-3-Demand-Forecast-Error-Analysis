@@ -1,0 +1,3 @@
+TEST ID: T06 - Chronological split & future leakage prevention
+Train max date < Test min date for all SKUs: True
+Earlier predictions invariant under final-date perturbation: True

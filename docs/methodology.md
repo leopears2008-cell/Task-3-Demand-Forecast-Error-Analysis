@@ -58,3 +58,14 @@ By contrast, a **frozen-origin recursive multi-step forecast** from $T_{\text{tr
 - **RMSE (Root Mean Squared Error):** Square root of the average squared error $\sqrt{\frac{1}{n}\sum (y_t - \hat{y}_t)^2}$. Because errors are squared before averaging, RMSE penalizes large errors (such as missed promotion spikes) more heavily than MAE.
 - **MAPE (Mean Absolute Percentage Error):** Average percentage error $\frac{100}{n}\sum \frac{|y_t - \hat{y}_t|}{|y_t|}$. Intuitive scale-free percentage, but mathematically undefined (`NaN`) whenever any $y_t = 0$.
 - **sMAPE (Symmetric MAPE):** $\frac{100}{n}\sum \frac{2|y_t - \hat{y}_t|}{|y_t| + |\hat{y}_t|}$ (with $0/0 \equiv 0$). Bounded between $0\%$ and $200\%$ and remains safely defined even when occasional zero-demand observations occur.
+
+---
+
+## 5. Task 03 Extension: Error Comparison & Promotion Analysis
+
+Building directly on the validated Task 2 pipeline (`src/task3_main.py`):
+
+1. **Working Dataset Preparation (`src/task3_validation/validator.py`):** Validates all raw columns, dtypes, ISO dates, string SKU identifiers, missing values, duplicates, negative units, invalid promotions, chronological monotonicity, and calendar coverage, writing `data/processed/working_dataset.csv` without modifying `data/raw/practice-data.csv`.
+2. **Case A / Case B Forecast Resolution (`src/forecasting/baselines.py`):** Reuses verified Task 2 predictions (`outputs/forecasts/forecasts.csv`) when present and verified against reconstructed baselines (`CASE_A_REUSED_TASK2`), or reconstructs them chronologically (`CASE_B_RECONSTRUCTED`) when absent.
+3. **Row-Level Error Table & Verified Scoring (`src/error_analysis/metrics.py`):** Computes `forecast_error = actual_units - predicted_units`, `absolute_error`, and `squared_error` across paired holdout observations (`output/forecast_predictions.csv`), then aggregates overall (`output/model_comparison.csv`) and per-SKU (`output/error_comparison.csv`) MAE and RMSE via `sklearn.metrics` with independent pure-NumPy cross-verification.
+4. **Promotion Error Segmentation (`src/error_analysis/promotion_analysis.py`):** Compares MAE and RMSE across `promotion = 0` and `promotion = 1` overall (`output/overall_promotion_comparison.csv`) and per SKU (`output/promotion_error_comparison.csv`). Empty subgroups emit `NaN` rather than substituting `0.0`, and findings are framed strictly as observed associations.

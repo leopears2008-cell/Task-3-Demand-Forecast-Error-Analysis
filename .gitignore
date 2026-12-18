@@ -222,6 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Keep Task 02 validation evidence logs tracked
+# Keep Task 02 and Task 03 validation evidence logs tracked
 !outputs/validation/evidence/*.log
+!evidence/*.log
 

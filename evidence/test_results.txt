@@ -1,0 +1,43 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\pc\Desktop\ml intern\swynex-chronological-baseline\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\pc\Desktop\ml intern\swynex-chronological-baseline
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.15.1
+collecting ... collected 32 items
+
+tests/test_baseline_models.py::test_last_value_and_moving_average_exact_calculations PASSED [  3%]
+tests/test_baseline_models.py::test_configurable_moving_average_window PASSED [  6%]
+tests/test_baseline_models.py::test_insufficient_moving_average_history_handling PASSED [  9%]
+tests/test_baseline_models.py::test_no_future_target_leakage PASSED      [ 12%]
+tests/test_baseline_models.py::test_sku_isolation PASSED                 [ 15%]
+tests/test_chronological_split.py::test_training_dates_strictly_precede_test_dates_per_sku PASSED [ 18%]
+tests/test_chronological_split.py::test_unsorted_input_still_produces_chronological_split PASSED [ 21%]
+tests/test_chronological_split.py::test_insufficient_history_raises_explicit_error PASSED [ 25%]
+tests/test_data_validation.py::test_load_official_practice_data_preserves_sku_as_string PASSED [ 28%]
+tests/test_data_validation.py::test_empty_and_missing_input_handling PASSED [ 31%]
+tests/test_data_validation.py::test_invalid_dates_rejected PASSED        [ 34%]
+tests/test_data_validation.py::test_duplicate_sku_date_rejected PASSED   [ 37%]
+tests/test_data_validation.py::test_missing_values_rejected_without_silent_imputation PASSED [ 40%]
+tests/test_data_validation.py::test_invalid_promotion_and_non_numeric_units_rejected PASSED [ 43%]
+tests/test_data_validation.py::test_missing_columns_and_blank_sku_rejected PASSED [ 46%]
+tests/test_data_validation.py::test_unsorted_input_is_sorted_chronologically_and_preserved PASSED [ 50%]
+tests/test_evaluation.py::test_metrics_computed_on_identical_observations PASSED [ 53%]
+tests/test_evaluation.py::test_zero_demand_mape_handled_safely_without_silent_removal PASSED [ 56%]
+tests/test_evaluation.py::test_empty_forecasts_raises_evaluation_error PASSED [ 59%]
+tests/test_evaluation.py::test_pipeline_end_to_end_reproducibility PASSED [ 62%]
+tests/test_forecasting.py::test_case_a_reuses_task2_forecasts_with_exact_parity PASSED [ 65%]
+tests/test_forecasting.py::test_corrupt_task2_forecasts_rejected PASSED  [ 68%]
+tests/test_forecasting.py::test_chronological_split_integrity_and_zero_leakage PASSED [ 71%]
+tests/test_metrics.py::test_mae_and_rmse_calculation_correctness PASSED  [ 75%]
+tests/test_metrics.py::test_empty_metric_inputs_return_nan_never_zero PASSED [ 78%]
+tests/test_metrics.py::test_paired_long_table_excludes_incomplete_rows_equally PASSED [ 81%]
+tests/test_metrics.py::test_sku_grouping_correctness PASSED              [ 84%]
+tests/test_metrics.py::test_promotion_grouping_and_empty_subgroup_handling PASSED [ 87%]
+tests/test_validation.py::test_normal_input_verification_preserves_raw_and_skus PASSED [ 90%]
+tests/test_validation.py::test_missing_and_empty_input_rejected PASSED   [ 93%]
+tests/test_validation.py::test_constraint_violations_rejected PASSED     [ 96%]
+tests/test_validation.py::test_task3_validation_suite_and_pipeline_reproducibility PASSED [100%]
+
+============================= 32 passed in 28.05s =============================

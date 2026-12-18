@@ -1,0 +1,2 @@
+TEST ID: T05 - Missing values
+Rejection -> MissingValuesError: Missing (NaN/null) values detected in required columns: {'units': 1}.

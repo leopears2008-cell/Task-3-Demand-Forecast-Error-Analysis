@@ -1,0 +1,17 @@
+TEST ID: T01 - Normal input
+Input: data/raw/practice-data.csv (rows=160)
+Forecast source mode: CASE_A_REUSED_TASK2 (parity_verified=True)
+Paired holdout rows evaluated per model: 33
+Long prediction rows: 66 (excluded_incomplete=0)
+Overall model comparison:
+                  model    mae   rmse  observation_count  mean_error  max_absolute_error
+    Last-Value Baseline 4.6970 5.6702                 33      0.3333                14.0
+Moving-Average Baseline 3.7374 4.7666                 33      0.7677                14.0
+SKU-wise comparison:
+                  model    sku    mae   rmse  observation_count
+    Last-Value Baseline SKU-01 4.8182 6.3030                 11
+Moving-Average Baseline SKU-01 3.8182 5.3992                 11
+    Last-Value Baseline SKU-02 4.8182 5.2829                 11
+Moving-Average Baseline SKU-02 3.7273 4.6374                 11
+    Last-Value Baseline SKU-03 4.4545 5.3683                 11
+Moving-Average Baseline SKU-03 3.6667 4.1839                 11

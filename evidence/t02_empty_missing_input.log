@@ -1,0 +1,4 @@
+TEST ID: T02 - Missing or empty input
+Missing file -> FileNotFoundError: missing_practice_data.csv not found
+0-byte file -> EmptyInputFileError: empty_zero_bytes.csv is empty (0 bytes)
+Header-only 0-row CSV -> EmptyDatasetError: Input dataset contains 0 records; cannot proceed.

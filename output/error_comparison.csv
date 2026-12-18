@@ -1,0 +1,7 @@
+model,sku,mae,rmse,observation_count
+Last-Value Baseline,SKU-01,4.8182,6.303,11
+Moving-Average Baseline,SKU-01,3.8182,5.3992,11
+Last-Value Baseline,SKU-02,4.8182,5.2829,11
+Moving-Average Baseline,SKU-02,3.7273,4.6374,11
+Last-Value Baseline,SKU-03,4.4545,5.3683,11
+Moving-Average Baseline,SKU-03,3.6667,4.1839,11

@@ -1,0 +1,2 @@
+TEST ID: T04 - Duplicate (date, sku)
+Rejection -> DuplicateKeyError: Duplicate (sku, date) combination(s) detected (2 conflicting rows). Sample keys: [{'sku': 'SKU-01', 'date': '2026-01-01'}].

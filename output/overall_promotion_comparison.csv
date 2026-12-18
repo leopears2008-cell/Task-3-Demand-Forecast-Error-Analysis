@@ -1,0 +1,5 @@
+model,promotion,mae,rmse,observation_count
+Last-Value Baseline,0,3.7647,4.64,17
+Moving-Average Baseline,0,3.2941,4.1032,17
+Last-Value Baseline,1,5.6875,6.5907,16
+Moving-Average Baseline,1,4.2083,5.3826,16
