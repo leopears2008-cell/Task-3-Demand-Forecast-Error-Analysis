@@ -9,7 +9,7 @@
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![Tests](https://img.shields.io/badge/pytest-32%2F32%20passing-brightgreen?logo=pytest&logoColor=white)
-![Validation](https://img.shields.io/badge/validation-T01%E2%80%93T12%20%7C%20T01%E2%80%93T07%20PASS-success)
+![Validation](https://img.shields.io/badge/validation-Task%2002%20%26%2003%20PASS-success)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 **Swynex Technologies · ML Engineer Internship · Task 02 & Task 03**
@@ -205,7 +205,7 @@ Additional charts: `promotion_mae_comparison.png`, `promotion_rmse_comparison.pn
 ## 🧱 Project Structure
 
 ```text
-swynex-chronological-baseline/
+Task-3-Demand-Forecast-Error-Analysis/
 ├── .github/workflows/ci.yml          # CI: runs pytest
 ├── data/
 │   ├── raw/                          # practice-data, data-dictionary, validation-template (immutable)
@@ -243,8 +243,8 @@ swynex-chronological-baseline/
 
 **Install (Windows PowerShell)**
 ```powershell
-git clone https://github.com/leopears2008-cell/swynex-chronological-baseline.git
-cd swynex-chronological-baseline
+git clone https://github.com/leopears2008-cell/Task-3-Demand-Forecast-Error-Analysis.git
+cd Task-3-Demand-Forecast-Error-Analysis
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
